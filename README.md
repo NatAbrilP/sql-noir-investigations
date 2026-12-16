@@ -1,26 +1,28 @@
 # SQL Noir Investigations
 
-\<p align="center">
-&#x20; \<strong>SQL Case Studies & Relational Data Analysis\</strong>
-\</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/SQL-Data%20Analysis-4479A1?logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-Data%20Analysis-4479A1?logo=mysql\&logoColor=white)" alt="SQL">
-&#x20; \<img src="[https://img.shields.io/badge/Database-Relational-blue](https://img.shields.io/badge/Database-Relational-blue)" alt="Relational Database">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" alt="Project Status">
-&#x20; \<img src="[https://img.shields.io/badge/Language-English%20%7C%20Spanish-orange](https://img.shields.io/badge/Language-English%20%7C%20Spanish-orange)" alt="Languages">
-\</p>
+<p align="center">
+  <strong>SQL Case Studies & Relational Data Analysis</strong>
+</p>
 
-\<p align="center">
-&#x20; \<a href="#english">English\</a> ·
-&#x20; \<a href="#español">Español\</a>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-Data%20Analysis-4479A1?logo=mysql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Database-Relational-blue" alt="Relational Database">
+  <img src="https://img.shields.io/badge/Status-Completed-success" alt="Project Status">
+  <img src="https://img.shields.io/badge/Language-English%20%7C%20Spanish-orange" alt="Languages">
+</p>
+
+<p align="center">
+  <a href="#english">English</a> ·
+  <a href="#español">Español</a>
+</p>
+
 
 ---
 
 \<a name="english">\</a>
 
-# 🇬🇧 English
+# English
 
 ## About the Project
 
@@ -136,7 +138,7 @@ This project is part of my learning journey in **SQL and Data Analytics**.
 
 \<a name="español">\</a>
 
-# 🇦🇷 Español
+# Español
 
 ## Sobre el proyecto
 
